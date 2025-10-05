@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universe Explorer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Start Screen -->
+    <div id="startScreen" class="screen active">
+        <button id="startButton" class="start-btn">START</button>
+    </div>
+
+    <!-- Main Universe Explorer -->
+    <div id="universeScreen" class="screen">
+        <!-- Info Button -->
+        <button id="infoButton" class="info-btn">INFO</button>
+        
+        <!-- Celestial Object Display -->
+        <div id="celestialObject" class="celestial-object">
+            <div id="earth" class="object earth">
+                <img src="Earth.jpeg" alt="Earth" />
+            </div>
+            <div id="solarSystem" class="object solar-system">
+                <img src="Solar system.jpeg" alt="Solar System" />
+            </div>
+            <div id="oortCloud" class="object oort-cloud">
+                <img src="Oort cloud.jpeg" alt="Oort Cloud" />
+            </div>
+            <div id="milkyWay" class="object milky-way">
+                <img src="Milky way.jpeg" alt="Milky Way Galaxy" />
+            </div>
+            <div id="localGroup" class="object local-group">
+                <img src="Local Galaxy group.jpeg" alt="Local Galaxy Group" />
+            </div>
+            <div id="laniakea" class="object laniakea">
+                <img src="Laniakea.jpeg" alt="Laniakea Supercluster" />
+            </div>
+            <div id="universe" class="object universe">
+                <img src="Observable universe.jpeg" alt="Observable Universe" />
+            </div>
+        </div>
+        
+        <!-- Scale Display -->
+        <div class="scale-display">
+            <div class="scale-info">
+                <span id="currentScale">Earth</span>
+                <span id="lightYearDistance">0 light years</span>
+            </div>
+        </div>
+        
+        <!-- Object Size Display -->
+        <div class="size-display">
+            <div class="size-info">
+                <span id="objectSize">Diameter: 12,742 km</span>
+                <span id="objectMass">Mass: 5.97 × 10²⁴ kg</span>
+            </div>
+        </div>
+        
+        <!-- Zoom Controls -->
+        <div class="zoom-controls">
+            <button id="zoomIn" class="zoom-btn">Zoom In</button>
+            <div class="zoom-slider-container">
+                <div class="zoom-slider">
+                    <div class="zoom-track">
+                        <div class="zoom-handle" id="zoomHandle"></div>
+                    </div>
+                    <div class="zoom-labels">
+                        <span>Earth</span>
+                        <span>Solar System</span>
+                        <span>Oort Cloud</span>
+                        <span>Milky Way</span>
+                        <span>Local Group</span>
+                        <span>Laniakea</span>
+                        <span>Universe</span>
+                    </div>
+                </div>
+            </div>
+            <button id="zoomOut" class="zoom-btn">Zoom Out</button>
+        </div>
+    </div>
+
+    <!-- Info Popup -->
+    <div id="infoPopup" class="popup">
+        <div class="popup-content">
+            <button id="closePopup" class="close-btn">&times;</button>
+            <h2 id="popupTitle"></h2>
+            <div id="popupContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
